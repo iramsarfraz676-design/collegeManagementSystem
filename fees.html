@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fees | College Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <h1>College Management System</h1>
+</header>
+
+<!-- Navigation -->
+<nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="students.html">Students</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="courses.html">Courses</a>
+    <a href="fees.html" class="active">Fees</a>
+</nav>
+
+<!-- Main Content -->
+<main class="container">
+    <h2>Student Fees Details</h2>
+    <p class="description">
+        Track student fee payments and pending balances.
+    </p>
+
+    <!-- Summary Cards -->
+    <div class="summary">
+        <div class="card">
+            <h3>Total Students</h3>
+            <p>5</p>
+        </div>
+        <div class="card">
+            <h3>Total Collected</h3>
+            <p>₹ 242,000</p>
+        </div>
+        <div class="card">
+            <h3>Pending Fees</h3>
+            <p>₹ 52,000</p>
+        </div>
+    </div>
+
+    <!-- Search -->
+    <input type="text" class="search-box" placeholder="Search student...">
+
+    <!-- Fees Table -->
+    <table class="styled-table">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Student Name</th>
+                <th>Fee Amount</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Ali</td>
+                <td>50,000</td>
+                <td class="paid">Paid</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Ahmed</td>
+                <td>45,000</td>
+                <td class="paid">Paid</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Sara</td>
+                <td>48,000</td>
+                <td class="pending">Pending</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Hassan</td>
+                <td>52,000</td>
+                <td class="pending">Pending</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Ayesha</td>
+                <td>47,000</td>
+                <td class="paid">Paid</td>
+            </tr>
+        </tbody>
+    </table>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    © 2025 College Management System
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Students | College Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <h1>College Management System</h1>
+</header>
+
+<!-- Navigation -->
+<nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="students.html" class="active">Students</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="courses.html">Courses</a>
+    <a href="fees.html">Fees</a>
+</nav>
+
+<!-- Main Content -->
+<main class="container">
+    <h2>Student Records</h2>
+    <p class="description">
+        Manage student information and departments.
+    </p>
+
+    <!-- Search -->
+    <input type="text" class="search-box" placeholder="Search student...">
+
+    <!-- Students Table -->
+    <table class="styled-table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Student Name</th>
+                <th>Department</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Ali</td>
+                <td>Computer Science</td>
+                <td class="active-status">Active</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Ahmed</td>
+                <td>Business</td>
+                <td class="active-status">Active</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Sara</td>
+                <td>IT</td>
+                <td class="inactive-status">Inactive</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Hassan</td>
+                <td>Engineering</td>
+                <td class="active-status">Active</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Ayesha</td>
+                <td>Mathematics</td>
+                <td class="inactive-status">Inactive</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    © 2025 College Management System
+</footer>
+
+</body>
+</html>

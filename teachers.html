@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Teachers | College Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <h1>College Management System</h1>
+</header>
+
+<!-- Navigation -->
+<nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="students.html">Students</a>
+    <a href="teachers.html" class="active">Teachers</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="courses.html">Courses</a>
+    <a href="fees.html">Fees</a>
+</nav>
+
+<!-- Main Content -->
+<main class="container">
+    <h2>Teachers Directory</h2>
+    <p class="description">
+        Manage teacher information, subjects, and experience.
+    </p>
+
+    <!-- Search -->
+    <input type="text" class="search-box" placeholder="Search teacher or subject...">
+
+    <!-- Teachers Table -->
+    <table class="styled-table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Teacher Name</th>
+                <th>Subject</th>
+                <th>Experience</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Mr. Khan</td>
+                <td>Programming</td>
+                <td>5 Years</td>
+                <td class="active-status">Active</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Ms. Sara</td>
+                <td>Physics</td>
+                <td>3 Years</td>
+                <td class="active-status">Active</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Mr. Ali</td>
+                <td>Math</td>
+                <td>4 Years</td>
+                <td class="inactive-status">On Leave</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Ms. Ayesha</td>
+                <td>English</td>
+                <td>6 Years</td>
+                <td class="active-status">Active</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Mr. Hassan</td>
+                <td>Database</td>
+                <td>2 Years</td>
+                <td class="inactive-status">On Leave</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    © 2025 College Management System
+</footer>
+
+</body>
+</html>

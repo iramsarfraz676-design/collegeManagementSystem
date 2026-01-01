@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance | College Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <h1>College Management System</h1>
+</header>
+
+<!-- Navigation -->
+<nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="students.html">Students</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="attendance.html" class="active">Attendance</a>
+    <a href="courses.html">Courses</a>
+    <a href="fees.html">Fees</a>
+</nav>
+
+<!-- Main Content -->
+<main class="container">
+    <h2>Student Attendance</h2>
+    <p class="description">
+        Daily attendance record of students.
+    </p>
+
+    <!-- Attendance Controls -->
+    <div class="attendance-controls">
+        <input type="date" class="date-input">
+        <input type="text" class="search-box" placeholder="Search student...">
+    </div>
+
+    <!-- Summary -->
+    <div class="summary">
+        <div class="card">
+            <h3>Total Students</h3>
+            <p>5</p>
+        </div>
+        <div class="card">
+            <h3>Present</h3>
+            <p>3</p>
+        </div>
+        <div class="card">
+            <h3>Absent</h3>
+            <p>2</p>
+        </div>
+    </div>
+
+    <!-- Attendance Table -->
+    <table class="styled-table">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Student Name</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Ali</td>
+                <td class="present">Present</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Ahmed</td>
+                <td class="absent">Absent</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Sara</td>
+                <td class="present">Present</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Hassan</td>
+                <td class="present">Present</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Ayesha</td>
+                <td class="absent">Absent</td>
+            </tr>
+        </tbody>
+    </table>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    © 2025 College Management System
+</footer>
+
+</body>
+</html>
